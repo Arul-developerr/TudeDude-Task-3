@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(64, 220, 205);
+}
+
+.one{
+    font-size: medium; 
+}
+.three{
+    font-size: small;
+    
+}
+.hcolor{
+    color:blue;
+
+}
+.i{
+    
+    background-color: brown;
+}
+.head{
+    color:red;
+}
+
+#para{
+    color:green;
+}
+#spara{
+    color: black;
+    font-size: large;
+}
+p{
+    color:white
+}
+
+.atag p{
+    font-size: large;
+    font-weight: bold;
+    color: black;
+}
+
+.atag a{
+    text-decoration: none;
+}
+.atag .here{
+    background-color: yellow;
+}
+.atag .here2{
+    background-color: blue;
+}
+
+ol li:nth-child(2) {
+    color: blue;
+}
+ol li:nth-child(3) {
+    color: red;
+}
